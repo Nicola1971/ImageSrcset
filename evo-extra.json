@@ -1,0 +1,9 @@
+{
+  "name": "ImageSrcset",
+  "type": "snippet",
+  "name_in_evo": "ImageSrcset",
+  "category": "Images",
+  "description": "Create responsive image Srcset with PHPThumb",
+  "author": "Nicola1971",
+  "image": "assets/snippet/imagesrcset/thumb.webp"
+}
